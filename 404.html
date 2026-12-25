@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!-- Preview: mudanca estrutural em lib pede hot restart, nao so hot reload. -->
+<html lang="pt-BR">
+<head>
+  <base href="/VACATIO-FLUTTER-PAGES/">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Vade Mecum do Vacatio: leis, Biblioteca, Audioaulas e Chat Jurídico.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#07090D">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Vade Mecum">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preload" as="image" href="splash-bg.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="splash-logo.webp" fetchpriority="high">
+  <title>Vade Mecum</title>
+  <style>
+    html,body{margin:0;height:100%;background:#07090D;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+    /* Casca web igual a forma final da splash aprovada, mesma
+       mecanica do Estudos Juridicos: o navegador pinta a splash
+       na hora, nunca tela branca, o Flutter assume no
+       flutter-first-frame e a casca some sem fade. Correcao do
+       print de Mason em 2026-12-24, preview abrindo em branco
+       porque a casca era a padrao do Flutter, sem fundo, sem
+       logo e sem viewport. */
+    #carregando{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px 20px;box-sizing:border-box;background:radial-gradient(circle at 50% 41%,transparent 28%,rgba(0,0,0,.8) 92%),linear-gradient(rgba(0,0,0,.15),rgba(0,0,0,.35) 48%,rgba(7,9,13,.95)),linear-gradient(rgba(7,9,13,.2),rgba(7,9,13,.2)),#07090D url('splash-bg.webp') top center/cover no-repeat;z-index:10;pointer-events:none}
+    #carregando .coluna{display:flex;flex-direction:column;align-items:center;width:min(540px,calc(100vw - 40px))}
+    #carregando .logo-splash{width:148px;height:148px;object-fit:contain;margin:25px 0}
+    #carregando h1{margin:22px 0 0;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:31px;line-height:1.08;font-weight:600;text-shadow:0 2px 10px rgba(0,0,0,.95);white-space:nowrap}
+    #carregando .uso{margin-top:7px;font-size:11px;font-weight:700;letter-spacing:3.1px;text-shadow:0 2px 6px rgba(0,0,0,.95);white-space:nowrap}
+    #carregando .fio{margin-top:13px;width:84px;height:1.4px;background:linear-gradient(90deg,transparent,#FBBF24,transparent)}
+    #carregando .citacao{margin-top:17px;border-left:2px solid rgba(251,191,36,.75);padding-left:10px;text-align:left;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:13px;line-height:1.25;color:rgba(255,255,255,.92);text-shadow:0 2px 5px rgba(0,0,0,.95)}
+    #carregando .barra{margin-top:30px;width:152px;height:2.4px;border-radius:999px;background:linear-gradient(90deg,#D97706,#FBBF24,#FDE68A);box-shadow:0 0 8px rgba(245,158,11,.4)}
+    #carregando #falha{display:none;margin:18px 0 0;color:#fff;font-size:14px;line-height:1.45;max-width:420px}
+    @media (min-width:640px){#carregando .logo-splash{width:176px;height:176px;margin:30px 0}#carregando h1{font-size:38px}#carregando .uso{font-size:12px;letter-spacing:3.5px}#carregando .fio{width:104px}#carregando .citacao{font-size:14px}#carregando .barra{width:188px}}
+    @media (max-height:559px),(max-width:359px){#carregando .logo-splash{width:118px;height:118px;margin:20px 0}#carregando h1{margin-top:14px}#carregando .citacao{margin-top:12px}#carregando .barra{margin-top:20px}}
+  </style>
+</head>
+<body>
+  <main id="carregando" aria-label="Vade Mecum, uso profissional">
+    <div class="coluna">
+      <img class="logo-splash" src="splash-logo.webp" alt="" width="148" height="148" fetchpriority="high">
+      <h1>Vade Mecum</h1>
+      <div class="uso">USO PROFISSIONAL</div>
+      <div class="fio" aria-hidden="true"></div>
+      <div class="citacao">Domine as leis,<br>imponha respeito.</div>
+      <div class="barra" aria-hidden="true"></div>
+      <p id="falha" role="alert"></p>
+    </div>
+  </main>
+  <noscript>Ative o JavaScript para abrir o Vade Mecum.</noscript>
+  <script>
+    (function () {
+      var casca = document.getElementById('carregando');
+      function esconder() {
+        if (!casca) return;
+        var elemento = casca;
+        casca = null;
+        elemento.style.visibility = 'hidden';
+        elemento.setAttribute('aria-hidden', 'true');
+      }
+      window.addEventListener('flutter-first-frame', esconder, { once: true });
+      function avisarFalha(texto) {
+        if (!casca) return;
+        var falha = document.getElementById('falha');
+        if (falha) {
+          falha.textContent = texto;
+          falha.style.display = 'block';
+        }
+      }
+      window.addEventListener('error', function () {
+        avisarFalha('Falha ao carregar o aplicativo. Reabra o preview pelo bat.');
+      }, { once: true });
+      window.addEventListener('unhandledrejection', function () {
+        avisarFalha('Erro ao iniciar o aplicativo. Reabra o preview pelo bat.');
+      }, { once: true });
+      setTimeout(function () {
+        avisarFalha('Demorou para abrir. Aguarde mais um pouco ou reinicie o preview pelo bat.');
+      }, 90000);
+    })();
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
