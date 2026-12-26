@@ -35937,7 +35937,7 @@ $iaem:1}
 A.aXv.prototype={
 $1(a){var s=A.e3().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"https://www.gstatic.com/flutter-canvaskit/9cd60c2018612c4602571f959abc20236181c996/":s)+a},
+return(s==null?"canvaskit/":s)+a},
 $S:51}
 A.Sr.prototype={
 l(){if(this.b)return
@@ -117365,9 +117365,9 @@ s=A.aN(s,B.bd,t.w).w
 q=A.S(n.a.c.c,m,m,m,m,m,m,B.agm,m,m)
 p=l.length
 o=t.p
-p=A.b0(A.b([q,B.cq,B.alh,B.cq,A.S(p===0?"Sem cap\xedtulos nesta lei":""+p+" trechos para navegar",m,m,m,m,m,m,B.bb,m,m)],o),B.U,m,B.n,B.o)
+p=A.b0(A.b([q,B.cq,B.ali,B.cq,A.S(p===0?"Sem cap\xedtulos nesta lei":""+p+" trechos para navegar",m,m,m,m,m,m,B.bb,m,m)],o),B.U,m,B.n,B.o)
 q=l.length
-return A.aW(m,A.b0(A.b([new A.a8(new A.U(20,s.r.b+18,20,12),p,m),B.R8,A.cG(q===0?B.a7u:A.b0Z(n.f,new A.aSP(n,l),q,B.apW,B.Sc),1)],o),B.U,m,B.n,B.o),B.k,m,m,B.LS,m,m,B.apo,m,m,m,m,300)},
+return A.aW(m,A.b0(A.b([new A.a8(new A.U(20,s.r.b+18,20,12),p,m),B.R8,A.cG(q===0?B.a7v:A.b0Z(n.f,new A.aSP(n,l),q,B.apW,B.Sc),1)],o),B.U,m,B.n,B.o),B.k,m,m,B.LS,m,m,B.apo,m,m,m,m,300)},
 a3L(a,b){var s=A.b0K(a)
 return new A.uJ(s.a,s.b,s.c,B.e.bZ(s.d+b,0,1)).Uz()},
 Xw(a){var s=this.c
@@ -117489,11 +117489,11 @@ for(k=d.a.b,f=A.a_(k).i("ak<1>"),f=A.Bc(new A.ak(k,new A.aT0(m),f),15,f.i("C.E")
 a=k.c
 l.push(new A.a8(B.dC,A.b_C(new A.N("chip-recente-"+a,e),A.S("Art. "+a,a7,a7,a7,a7,a7,a7,a7,a7,a7),new A.aT1(s,a8,k)),a7))}n.push(new A.aK(a7,52,A.d3(l,a7,a7,B.vg,B.as,!1),a7))}l=b0.a===B.eO
 if(!l)n.push(B.lG)
-else if(q.gaa(a8))n.push(B.a7s)
+else if(q.gaa(a8))n.push(B.a7t)
 else{k=s.d
 if(k==="Ementa"||k==="Favoritos"){k=A.b([A.S(i+". "+A.bbi(h)+". "+g,a7,a7,a7,a7,a7,a7,A.cq(a7,a7,B.f.O(0.65),a7,a7,a7,a7,a7,a7,a7,a7,14,a7,a7,B.q,a7,a7,!0,a7,a7,a7,a7,a7,a7,a7,a7),B.aM,a7),B.cp,B.akL,B.c_],j)
 i=d.a.a
-if(!new A.ak(i,new A.aT2(m),A.a_(i).i("ak<1>")).ga1(0).t())k.push(B.alT)
+if(!new A.ak(i,new A.aT2(m),A.a_(i).i("ak<1>")).ga1(0).t())k.push(B.alU)
 else for(i=B.b.ga1(d.a.a),m=new A.jP(i,new A.aT3(m));m.t();){h=i.gL()
 g=h.c
 f=A.S("Art. "+g,a7,a7,a7,a7,a7,a7,B.ms,a7,a7)
@@ -117977,7 +117977,7 @@ r=A.bt(A.b([r,A.ef(h,h,A.cw(p,s?B.y:B.f,h,h),h,B.apr,new A.aQz(i),h,h,q),B.es,A.
 c=A.b([A.S(A.bcj(c),h,h,h,h,h,h,B.ahV,h,h)],a)
 s=d.b
 if(s.length!==0)c.push(A.S(s,h,h,h,h,h,h,B.agX,h,h))
-c=A.bt(A.b([A.cG(A.b0(c,B.U,h,B.n,B.o),1),B.dk,A.HQ(B.Vq,B.aor,B.alK,new A.aQB(i),A.b1e(h,h,B.Q,h,h,h,h,h,h,B.cG,h,h,B.Sj,h,new A.cc(A.aP(12),B.t),B.bS,h,h,h,h))],a),B.U,h,B.n,B.o,0)
+c=A.bt(A.b([A.cG(A.b0(c,B.U,h,B.n,B.o),1),B.dk,A.HQ(B.Vq,B.aor,B.alL,new A.aQB(i),A.b1e(h,h,B.Q,h,h,h,h,h,h,B.cG,h,h,B.Sj,h,new A.cc(A.aP(12),B.t),B.bS,h,h,h,h))],a),B.U,h,B.n,B.o,0)
 s=A.b([],a)
 for(q=t.O,o=0;o<5;++o){n=B.a2I[o]
 p=new A.aq(12,12)
@@ -118027,7 +118027,7 @@ case 1:return A.j(q,r)}})
 return A.k($async$$0,r)},
 $S:765}
 A.aQe.prototype={
-$1(a){var s=null,r=A.aN(a,B.hM,t.w).w,q=this.b,p=A.b([A.S("Anota\xe7\xe3o do "+this.a.a,s,s,s,s,s,s,B.ri,s,s),B.b2,A.KM(s,B.bM,!0,s,!0,B.J,s,A.aaL(),q,s,s,s,s,s,2,B.VY,B.af,!0,s,s,!0,s,!1,s,B.d5,s,s,s,B.aom,s,s,s,s,s,8,4,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.c7,s,s,s,s,s,s,s,s,s,s,s,B.mr,!0,B.aF,s,B.et,s,s,s,s),B.d3,A.l6(B.alL,B.aoZ,new A.aQc(a),s)],t.p)
+$1(a){var s=null,r=A.aN(a,B.hM,t.w).w,q=this.b,p=A.b([A.S("Anota\xe7\xe3o do "+this.a.a,s,s,s,s,s,s,B.ri,s,s),B.b2,A.KM(s,B.bM,!0,s,!0,B.J,s,A.aaL(),q,s,s,s,s,s,2,B.VY,B.af,!0,s,s,!0,s,!1,s,B.d5,s,s,s,B.aom,s,s,s,s,s,8,4,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.c7,s,s,s,s,s,s,s,s,s,s,s,B.mr,!0,B.aF,s,B.et,s,s,s,s),B.d3,A.l6(B.alM,B.aoZ,new A.aQc(a),s)],t.p)
 if(q.a.a.length!==0)p.push(A.p3(B.am3,s,new A.aQd(q,a),s))
 return A.hg(!0,new A.a8(new A.U(20,20,20,20+r.f.d),A.AV(A.b0(p,B.bk,s,B.n,B.b0),s,B.S),s),B.ag,!0)},
 $S:277}
@@ -118044,7 +118044,7 @@ $S:767}
 A.aQm.prototype={
 $2(a,b){var s,r,q,p,o,n=null,m=A.aN(a,B.hM,t.w).w,l=this.b,k=A.S("Grifar no "+l.a,n,n,n,n,n,n,B.ri,n,n),j=this.c,i=A.KM(n,B.bM,!1,n,!0,B.J,n,A.aaL(),j,n,n,n,n,n,2,B.VZ,B.af,!0,n,n,!0,n,!1,n,B.d5,n,n,n,B.aog,n,n,n,n,n,4,2,n,!1,"\u2022",n,n,n,n,n,!1,n,n,!1,n,!0,n,B.c7,n,n,n,n,n,n,n,n,n,n,n,B.mr,!0,B.aF,n,B.et,n,n,n,n),h=t.p,g=A.b([],h)
 for(s=t.O,r=this.a,q=0;q<4;++q){p=B.a1c[q]
-g.push(A.u1(n,new A.N("grifo-cor-"+p,s),A.S(p,n,n,n,n,n,n,n,n,n),n,new A.aQi(r,b,p),r.b===p,n,n,n))}l=A.b([k,B.bp,B.am4,B.b2,i,B.b2,A.Lu(B.dp,g,B.hE,0,8),B.b2,A.l6(B.alj,B.apk,new A.aQj(r,j,l,a,b),n)],h)
+g.push(A.u1(n,new A.N("grifo-cor-"+p,s),A.S(p,n,n,n,n,n,n,n,n,n),n,new A.aQi(r,b,p),r.b===p,n,n,n))}l=A.b([k,B.bp,B.am4,B.b2,i,B.b2,A.Lu(B.dp,g,B.hE,0,8),B.b2,A.l6(B.alk,B.apk,new A.aQj(r,j,l,a,b),n)],h)
 for(o=0;k=r.a,o<k.length;++o){k=k[o]
 l.push(A.eh(!1,n,n,n,!0,n,n,n,!0,n,new A.N("grifo-salvo-"+o,s),A.cw(B.iB,k.ga7u(),n,n),n,n,n,n,n,!1,n,n,n,n,n,n,n,A.S(k.a,n,2,B.R,n,n,n,B.ms,n,n),A.ef(n,n,B.Vk,n,n,new A.aQk(r,b,o),n,n,"Apagar grifo"),n))}l.push(B.bp)
 l.push(A.l6(B.akQ,B.ao8,new A.aQl(a),n))
@@ -118364,7 +118364,7 @@ $0(){return this.a.z=!1},
 $S:0}
 A.a3P.prototype={
 K(a2){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,c=new A.aL0(),b=A.o9("assets/images/logo-vacatio-434.webp",B.H,d,d,B.bX,B.jU,!1,56,d,56),a=e.e,a0=a==null,a1=t.p
-b=A.aW(d,A.bt(A.b([b,B.mi,A.cG(A.b0(A.b([B.ama,A.S(a0?"Vade Mecum e Biblioteca \u2022 Vers\xe3o 5.0.3":a.b+" \u2022 Vers\xe3o 5.0.3",d,d,d,d,d,d,B.aj2,d,d)],a1),B.U,d,B.n,B.o),1)],a1),B.u,d,B.n,B.o,0),B.k,d,d,B.LN,d,d,d,d,B.SR,d,d,d)
+b=A.aW(d,A.bt(A.b([b,B.mi,A.cG(A.b0(A.b([B.ama,A.S(a0?"Vade Mecum e Biblioteca \u2022 Vers\xe3o 5.0.4":a.b+" \u2022 Vers\xe3o 5.0.4",d,d,d,d,d,d,B.aj2,d,d)],a1),B.U,d,B.n,B.o),1)],a1),B.u,d,B.n,B.o,0),B.k,d,d,B.LN,d,d,d,d,B.SR,d,d,d)
 s=c.$3(B.eX,"Not\xedcias",new A.aKN(e))
 r=c.$3(B.de,"Leis",new A.aKO(e))
 q=c.$3(B.iC,"Li\xe7\xf5es",new A.aKP(e))
@@ -118384,7 +118384,7 @@ b=A.b([b,s,r,q,p,o,n,m,B.v3,l,k,j,i,h,A.aW(d,c.$4$subtitulo(B.iF,"Assinatura",g,
 a=a0?d:a.b
 if(a!=null&&B.H9.m(0,a.toLowerCase()))b.push(c.$4$subtitulo(B.Um,"Fun\xe7\xf5es Admin",new A.aKR(a2),"S\xf3 conta admin"))
 b.push(c.$4$subtitulo(B.pg,"Offline",new A.aKS(a2),"Seu estudo salvo no aparelho"))
-b.push(B.a7A)
+b.push(B.a7r)
 b.push(c.$4$subtitulo(B.wk,"Suporte",g,"Conta e assinatura"))
 return new A.Tz(B.ae,A.d3(b,d,d,B.ag,B.S,!1),B.apq)}}
 A.aL0.prototype={
@@ -118984,7 +118984,7 @@ s=A.bt(s,B.u,q,B.b8,B.o,0)}else s=A.S(a,q,q,q,q,q,q,B.Ir,q,q)
 return A.cG(A.d8(!1,p,!0,A.kk(A.aW(B.H,s,B.k,q,q,new A.aE(m,q,k,l,q,q,B.z),q,52,q,q,q,q,q,q),q,n),q,!0,q,q,q,q,new A.N("teclado-artigo-"+a,t.O),q,q,q,q,q,o,q,q,q,q,q,q,q),1)},
 DI(a){return this.LO(a,!0,null,!1)},
 K(a){var s,r,q=this,p=null,o=A.aN(a,B.bd,t.w).w,n=B.f.O(0.1),m=t.p,l=A.b([],m),k=q.c.length===0
-if(k)B.b.J(l,A.b([B.alA,B.hs,A.S("Digite o n\xfamero abaixo, por exemplo 5, 121 ou 927.",p,p,p,p,p,p,A.cq(p,p,B.f.O(0.55),p,p,p,p,p,p,p,p,11.5,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),B.aM,p),B.b2],m))
+if(k)B.b.J(l,A.b([B.alB,B.hs,A.S("Digite o n\xfamero abaixo, por exemplo 5, 121 ou 927.",p,p,p,p,p,p,A.cq(p,p,B.f.O(0.55),p,p,p,p,p,p,p,p,11.5,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),B.aM,p),B.b2],m))
 for(s=0;s<3;++s){r=B.a2z[s]
 B.b.J(l,A.b([A.bt(A.b([q.DI(r[0]),B.dO,q.DI(r[1]),B.dO,q.DI(r[2])],m),B.u,p,B.n,B.o,0),B.bp],m))}k=!k
 l.push(A.bt(A.b([q.LO("limpar",k,B.Uj,!0),B.dO,q.DI("0"),B.dO,q.LO("apagar",k,B.Uq,!0)],m),B.u,p,B.n,B.o,0))
@@ -119104,7 +119104,7 @@ return A.k($async$Ea,r)},
 aD7(a){var s=a.x5(),r=new A.aQO()
 return A.m(r.$1(A.mH(s)))+"/"+A.m(r.$1(A.mI(s)))+"/"+A.kp(s)},
 K(a){var s,r,q,p,o,n,m=this,l=null,k=m.a.d,j=k==null?l:k.a,i=j===!0
-j=A.lX(l,B.ae,0,B.ad,B.alH)
+j=A.lX(l,B.ae,0,B.ad,B.alI)
 s=t.p
 r=A.b([B.amn,B.bp,A.S(i?"Sua assinatura esta ativa. Nada muda na sua cobranca por abrir esta tela.":"Acesso total ao Vade Mecum, biblioteca, audio e praticar, na mesma conta do Vacatio.",l,l,l,l,l,l,B.aiU,l,l)],s)
 q=m.x
@@ -119121,11 +119121,11 @@ r.push(A.aW(l,A.b0(A.b([B.aaR,B.c_,A.S("Fonte, "+o+n+". Sem propaganda para quem
 r.push(B.cp)
 q=A.aP(18)
 p=A.cX(B.bj,1)
-r.push(A.aW(l,A.b0(A.b([B.alw,B.bp,B.akS,B.d3,A.HQ(B.V2,B.aok,B.akT,m.gard(),l)],s),B.bk,l,B.n,B.o),B.k,l,l,new A.aE(B.Q,l,p,q,l,l,B.z),l,l,B.apS,l,B.iv,l,l,l))
+r.push(A.aW(l,A.b0(A.b([B.alx,B.bp,B.akS,B.d3,A.HQ(B.V2,B.aok,B.akT,m.gard(),l)],s),B.bk,l,B.n,B.o),B.k,l,l,new A.aE(B.Q,l,p,q,l,l,B.z),l,l,B.apS,l,B.iv,l,l,l))
 r.push(B.b2)
 r.push(A.HQ(B.Vz,B.apM,B.alb,m.w?l:m.gaAJ(),l))
 return A.hh(j,B.ae,A.hg(!0,A.AV(A.dW(new A.dw(B.LJ,A.b0(r,B.bk,l,B.n,B.o),l),l,l),B.vi,B.S),B.ag,!0),l,l,l,l,l)},
-azS(){if(this.r)return B.a7v
+azS(){if(this.r)return B.a7w
 return A.GV(new A.aQQ(this))},
 anB(a){var s,r,q,p,o,n,m,l,k,j=null,i=A.btM(this.f,a),h=i==null,g=h?j:i.c
 if(g==null)g=a.e
@@ -119139,7 +119139,7 @@ o=r?B.y:B.bj
 o=A.cX(o,r?2:1)
 n=t.p
 m=A.b([A.S(h.toUpperCase(),j,j,j,j,j,j,B.ahR,j,j),B.es],n)
-if(r)m.push(A.aW(j,B.alv,B.k,j,j,new A.aE(B.y,j,j,A.aP(999),j,j,B.z),j,j,j,j,B.Tb,j,j,j))
+if(r)m.push(A.aW(j,B.alw,B.k,j,j,new A.aE(B.y,j,j,A.aP(999),j,j,B.z),j,j,j,j,B.Tb,j,j,j))
 m=A.bt(m,B.u,j,B.n,B.o,0)
 l=A.avm(B.ci,j,j,j,B.dQ,j,j,!0,j,A.dj(A.b([A.dj(j,j,j,j,j,j,j,j,j,B.aia,g),A.dj(j,j,j,j,j,j,j,j,j,B.bB,a.f)],t.VO),j,j,j,j,j,j,j,j,j,j),B.aF,j,j,B.ax,B.b3)
 m=A.b([m,B.b2,l,B.bo,A.S(s?"3 dias gratis para esta conta. Depois "+g+" por ano, se nao cancelar antes.":a.r,j,j,j,j,j,j,B.bB,j,j),B.d3],n)
@@ -119149,7 +119149,7 @@ n=this.w?j:new A.aQI(this,a,i)
 l=A.jj(B.y,j,B.f,j,B.op,new A.cc(A.aP(14),B.t),j)
 m.push(A.l6(A.S(s?"Comecar 3 dias gratis":"Assinar "+h,j,j,j,j,j,j,j,j,j),new A.N("assinar-"+h.toLowerCase(),q),n,l))
 m.push(B.bp)
-m.push(B.alJ)
+m.push(B.alK)
 return A.aW(j,A.b0(m,B.bk,j,B.n,B.o),B.k,j,j,new A.aE(B.Q,j,o,p,j,j,B.z),j,j,new A.N("plano-"+h.toLowerCase(),q),j,B.iv,j,j,j)}}
 A.aQW.prototype={
 $1(a){return this.acQ(a)},
@@ -119272,7 +119272,7 @@ A.bJ(s,!1).cn(A.cH(new A.aRB(),null,t.H))},
 K(a){var s,r,q,p,o,n=this,m=null,l=t.p,k=A.b([],l),j=n.a.c
 if(j!=null)k.push(A.ef(m,m,B.Vb,m,m,j,m,m,m))
 k.push(B.TO)
-k.push(A.us(B.V7,B.ape,B.alp,n.galN(),A.jj(B.y,m,m,m,m,m,m)))
+k.push(A.us(B.V7,B.ape,B.alq,n.galN(),A.jj(B.y,m,m,m,m,m,m)))
 k=A.bt(k,B.u,m,B.n,B.o,0)
 j=n.f.length
 s=n.r?1:0
@@ -119283,7 +119283,7 @@ p=A.S(q,m,m,m,m,m,m,m,m,m)
 j.push(new A.a8(B.dC,A.b_C(m,p,n.r?m:new A.aRH(n,q)),m))}j=A.AV(A.bt(j,B.u,m,B.n,B.o,0),m,B.as)
 p=A.cG(A.KM(m,B.bM,!1,m,!0,B.J,m,A.aaL(),n.d,m,m,m,m,m,2,A.Vk(m,new A.fx(4,A.aP(16),B.t),m,m,m,m,m,m,!0,m,m,m,m,m,m,B.Q,!0,m,m,m,m,m,m,m,m,m,m,m,m,m,B.bB,"Pergunte sobre a lei...",m,m,m,m,m,m,m,m,m,m,!0,!0,!1,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m),B.af,!0,m,m,!0,m,!1,m,B.d5,m,m,m,B.aoK,m,m,m,m,m,1,m,m,!1,"\u2022",m,m,m,new A.aRI(n),m,!1,m,m,!1,m,!0,m,B.c7,m,m,m,m,m,m,m,m,m,m,m,B.mr,!0,B.aF,m,B.et,m,B.If,m,m),1)
 o=n.r?m:n.gazN()
-return A.hg(!0,A.b0(A.b([new A.a8(B.oq,k,m),B.a7w,s,new A.a8(B.So,j,m),new A.a8(B.Sn,A.bt(A.b([p,B.d2,A.l6(B.Vh,B.apN,o,A.jj(B.y,m,m,B.ff,m,new A.cc(A.aP(16),B.t),m))],l),B.u,m,B.n,B.o,0),m)],l),B.u,B.apL,B.n,B.o),B.ag,!0)}}
+return A.hg(!0,A.b0(A.b([new A.a8(B.oq,k,m),B.a7x,s,new A.a8(B.So,j,m),new A.a8(B.Sn,A.bt(A.b([p,B.d2,A.l6(B.Vh,B.apN,o,A.jj(B.y,m,m,B.ff,m,new A.cc(A.aP(16),B.t),m))],l),B.u,m,B.n,B.o,0),m)],l),B.u,B.apL,B.n,B.o),B.ag,!0)}}
 A.aRD.prototype={
 $0(){var s=this.a
 s.r=!0
@@ -119310,7 +119310,7 @@ $1(a){return B.I3},
 $S:282}
 A.aRG.prototype={
 $2(a0,a1){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b=null,a=this.a.f
-if(a1>=a.length)return B.a7t
+if(a1>=a.length)return B.a7u
 s=a[a1]
 a=s.b
 r=a?B.dr:B.bQ
@@ -119343,11 +119343,11 @@ $1(a){return this.a.a27()},
 $S:13}
 A.Bj.prototype={
 K(a){var s=null
-return A.hh(A.lX(s,B.cF,s,B.f,B.akI),B.ae,A.hg(!0,A.d3(A.b([A.dW(A.aW(s,B.UZ,B.k,s,s,new A.aE(B.y,s,A.cX(B.f,3),s,s,s,B.bK),s,120,s,s,s,s,s,120),s,s),B.cp,B.alB,B.c_,B.amf,B.cp,B.NL,B.cp,A.us(B.Vp,B.aoW,B.akR,s,A.jj(s,s,s,B.HJ,s,s,s))],t.p),s,B.apQ,B.c7,B.S,!1),B.ag,!0),s,s,s,s,s)}}
+return A.hh(A.lX(s,B.cF,s,B.f,B.akI),B.ae,A.hg(!0,A.d3(A.b([A.dW(A.aW(s,B.UZ,B.k,s,s,new A.aE(B.y,s,A.cX(B.f,3),s,s,s,B.bK),s,120,s,s,s,s,s,120),s,s),B.cp,B.alC,B.c_,B.amf,B.cp,B.NL,B.cp,A.us(B.Vp,B.aoW,B.akR,s,A.jj(s,s,s,B.HJ,s,s,s))],t.p),s,B.apQ,B.c7,B.S,!1),B.ag,!0),s,s,s,s,s)}}
 A.Bh.prototype={
 K(a){var s,r=null,q=A.lX(r,B.cF,r,B.f,B.ame),p=A.aP(18),o=A.cX(B.bj,1),n=t.p,m=A.b([],n)
 for(s=0;s<3;++s)m.push(new A.a8(B.RX,A.nG(B.a2_[s],r,5),r))
-return A.hh(q,B.ae,A.hg(!0,A.d3(A.b([B.am7,B.bp,B.aln,B.cp,A.aW(r,A.b0(A.b([A.bt(m,B.u,r,B.n,B.o,0),A.pZ(A.aP(10),A.o9("assets/images/print-desktop-vacatio.png",B.H,r,r,B.bX,B.dt,!1,r,r,r))],n),B.u,r,B.n,B.o),B.k,r,r,new A.aE(B.P7,r,o,p,r,r,B.z),r,r,r,r,B.vd,r,r,r),B.bp,B.NP,B.cp,A.w9(u.H,r,B.agi),B.b2,A.us(B.V9,B.apy,B.alY,new A.aAI(a),A.jj(B.y,r,r,B.adW,r,r,r))],n),r,B.apw,B.c7,B.S,!1),B.ag,!0),r,r,r,r,r)}}
+return A.hh(q,B.ae,A.hg(!0,A.d3(A.b([B.am7,B.bp,B.alo,B.cp,A.aW(r,A.b0(A.b([A.bt(m,B.u,r,B.n,B.o,0),A.pZ(A.aP(10),A.o9("assets/images/print-desktop-vacatio.png",B.H,r,r,B.bX,B.dt,!1,r,r,r))],n),B.u,r,B.n,B.o),B.k,r,r,new A.aE(B.P7,r,o,p,r,r,B.z),r,r,r,r,B.vd,r,r,r),B.bp,B.NP,B.cp,A.w9(u.H,r,B.agi),B.b2,A.us(B.V9,B.apy,B.alY,new A.aAI(a),A.jj(B.y,r,r,B.adW,r,r,r))],n),r,B.apw,B.c7,B.S,!1),B.ag,!0),r,r,r,r,r)}}
 A.aAI.prototype={
 $0(){var s=0,r=A.l(t.H),q=this,p
 var $async$$0=A.h(function(a,b){if(a===1)return A.i(b,r)
@@ -119359,14 +119359,14 @@ return A.j(null,r)}})
 return A.k($async$$0,r)},
 $S:7}
 A.rB.prototype={
-K(a){var s,r,q,p,o,n,m,l=null,k=this.c,j=A.lX(l,B.cF,l,B.f,A.S(k?"Fun\xe7\xf5es Admin":"Notifica\xe7\xf5es",l,l,l,l,l,l,l,l,l)),i=t.p,h=A.b([B.alo,B.bp,B.aly,B.co],i)
+K(a){var s,r,q,p,o,n,m,l=null,k=this.c,j=A.lX(l,B.cF,l,B.f,A.S(k?"Fun\xe7\xf5es Admin":"Notifica\xe7\xf5es",l,l,l,l,l,l,l,l,l)),i=t.p,h=A.b([B.alp,B.bp,B.alz,B.co],i)
 for(s=t.O,r=0;r<3;++r){q=B.a0Z[r].a
 p=q[0]
 o=q[1]
 n=q[2]
 q=A.nG(q[3],A.cw(n,B.f,l,l),l)
 m=A.S(p,l,l,l,l,l,l,B.ai_,l,l)
-h.push(A.fm(A.eh(!1,l,l,l,!0,l,l,l,!0,l,new A.N("push-"+p,s),q,l,l,l,l,l,!1,l,l,l,l,l,A.S(o,l,l,l,l,l,l,B.bb,l,l),l,m,l,l),B.Q,B.eR,l))}if(k)B.b.J(h,A.b([B.bp,B.ami,B.bp,B.alU],i))
+h.push(A.fm(A.eh(!1,l,l,l,!0,l,l,l,!0,l,new A.N("push-"+p,s),q,l,l,l,l,l,!1,l,l,l,l,l,A.S(o,l,l,l,l,l,l,B.bb,l,l),l,m,l,l),B.Q,B.eR,l))}if(k)B.b.J(h,A.b([B.bp,B.ami,B.bp,B.alV],i))
 return A.hh(j,B.ae,A.d3(h,l,B.anU,B.c7,B.S,!1),l,l,l,l,l)}}
 A.Hr.prototype={
 E(){return"ModoContaVacatio."+this.b}}
@@ -119581,8 +119581,8 @@ p=A.jj(B.y,B.Q,B.f,n,B.S2,new A.cc(A.aP(14),B.t),n)
 s.push(A.l6(o.y?B.adX:A.S(r,n,n,n,n,n,n,B.ai1,n,n),B.apA,m,p))
 s.push(B.b2)
 m=A.b([],q)
-if(o.gpa()!==B.fa)m.push(A.p3(B.ale,B.aoD,o.y?n:new A.aSi(o),n))
-if(o.gpa()!==B.pY)m.push(A.p3(B.alI,B.ap8,o.y?n:new A.aSj(o),n))
+if(o.gpa()!==B.fa)m.push(A.p3(B.alf,B.aoD,o.y?n:new A.aSi(o),n))
+if(o.gpa()!==B.pY)m.push(A.p3(B.alJ,B.ap8,o.y?n:new A.aSj(o),n))
 if(o.gpa()===B.fa)m.push(A.p3(B.al8,B.apY,o.y?n:new A.aSk(o),n))
 s.push(A.Lu(B.J_,m,B.hE,0,0))
 m=A.b0(s,B.bk,n,B.n,B.o)
@@ -119619,7 +119619,7 @@ o=A.jj(B.y,i,B.f,i,B.op,new A.cc(A.aP(14),B.t),i)
 q=q?i:r.a
 o=A.us(B.Vo,B.apK,A.S(q===!0?"Minha assinatura":"Ver planos Premium",i,i,i,i,i,i,i,i,i),new A.aSm(j,f,r),o)
 q=j.y?i:j.gaAT()
-return A.b0(A.b([B.akU,B.mj,h,g,B.co,s,B.co,o,B.b2,A.HQ(B.V6,B.anN,B.alm,q,A.b1e(i,i,i,i,i,i,i,i,i,B.ad,i,i,B.op,i,new A.cc(A.aP(14),B.t),B.bS,i,i,i,i))],p),B.bk,i,B.n,B.o)},
+return A.b0(A.b([B.akU,B.mj,h,g,B.co,s,B.co,o,B.b2,A.HQ(B.V6,B.anN,B.aln,q,A.b1e(i,i,i,i,i,i,i,i,i,B.ad,i,i,B.op,i,new A.cc(A.aP(14),B.t),B.bS,i,i,i,i))],p),B.bk,i,B.n,B.o)},
 ap4(a){var s=a.x5(),r=new A.aS5()
 return A.m(r.$1(A.mH(s)))+"/"+A.m(r.$1(A.mI(s)))+"/"+A.kp(s)},
 K(a){var s=null,r=A.lX(s,B.ae,0,B.ad,B.amg),q=A.o9("assets/images/logo-vacatio-434.webp",B.H,s,s,B.bX,B.jU,!1,84,s,84)
@@ -119763,7 +119763,7 @@ p=a.d
 if(p.length===0){p=n==null?o:n.b
 if(p==null)p="Abrir no Vade Mecum"}return A.fm(A.eh(!1,o,o,o,!0,o,o,o,!0,o,new A.N("pessoal-"+(a.b+"::"+m),t.O),s,o,o,o,o,new A.aSs(this,a),!1,o,o,o,o,o,A.S(p,o,2,B.R,o,o,o,B.bb,o,o),o,q,B.df,o),B.Q,B.ed,o)},
 K(a){var s=null
-return A.hh(A.lX(s,B.cF,s,B.f,B.alC),B.ae,A.dn(this.f,new A.aSA(this),s),s,s,s,s,s)}}
+return A.hh(A.lX(s,B.cF,s,B.f,B.alD),B.ae,A.dn(this.f,new A.aSA(this),s),s,s,s,s,s)}}
 A.aSp.prototype={
 $1(a){var s=this.b.c
 if(s.length===0)s=null
@@ -119800,7 +119800,7 @@ k=A.W(new A.ak(s,new A.aSx(l),r),r.i("C.E"))}s=A.S(c.e?"Salvo no aparelho e sinc
 r=A.aN(a,B.aC,t.w).w.a.a>=700?4:2
 q=t.p
 p=A.b1I(A.b([d.DH(e,"Leis e artigos salvos",B.eg,B.y,c.a.length),d.DH("Recentes","Continue de onde parou",B.eW,B.aU,c.b.length),d.DH("Grifos","Trechos destacados",B.iB,B.e7,c.gaS8()),d.DH("Anota\xe7\xf5es","Suas notas por artigo",B.iE,B.eL,c.c.length)],q),!0,!0,!0)
-s=A.b([B.alr,B.bo,s,B.co,new A.o6(new A.wk(r,12,12,1.25,f),p,f,B.S,!1,f,f,B.iZ,f,!0,f,0,f,f,4,B.fh,B.af,f,f,B.J,B.aZ,f),B.co,new A.hV("Buscar em "+d.grk()+"...",new A.aSy(d),B.aoe,f,!1,!1,f,f,f),B.co,A.S(d.grk(),f,f,f,f,f,f,B.ri,f,f),B.c_],q)
+s=A.b([B.als,B.bo,s,B.co,new A.o6(new A.wk(r,12,12,1.25,f),p,f,B.S,!1,f,f,B.iZ,f,!0,f,0,f,f,4,B.fh,B.af,f,f,B.J,B.aZ,f),B.co,new A.hV("Buscar em "+d.grk()+"...",new A.aSy(d),B.aoe,f,!1,!1,f,f,f),B.co,A.S(d.grk(),f,f,f,f,f,f,B.ri,f,f),B.c_],q)
 r=k.length
 if(r===0){if(d.grk()==="Favoritos")d="Nenhum favorito ainda. Toque no cora\xe7\xe3o de um artigo para guardar aqui."
 else if(d.grk()==="Recentes")d="Nenhuma lei aberta ainda. Sua leitura recente aparece aqui."
@@ -120070,7 +120070,7 @@ if(o.length!==0)B.b.J(p,A.b([B.bo,A.S(o,s,s,s,s,s,s,B.bb,s,s)],q))
 p.push(B.er)
 p.push(A.w9(r.c,s,B.IA))
 o=r.r
-if(o.length!==0)B.b.J(p,A.b([B.er,B.alk,B.bo,A.w9(o,s,B.aip)],q))
+if(o.length!==0)B.b.J(p,A.b([B.er,B.all,B.bo,A.w9(o,s,B.aip)],q))
 if(r.w.length!==0)B.b.J(p,A.b([B.cp,A.us(B.pn,s,B.al7,new A.aRJ(r,a),A.jj(B.y,s,s,s,s,s,s))],q))
 return A.d3(p,b,s,B.vk,B.S,!1)},
 $S:290}
@@ -120303,8 +120303,8 @@ n=A.b([q,B.er,o,B.bo,A.S(B.b.b2(n,"\n"),r,r,r,r,r,r,B.Ih,r,r),B.er,A.w9(p.d,r,B.
 q=p.x
 if(q.length!==0)B.b.J(n,A.b([B.er,B.akZ,B.bo,A.w9(q,r,B.agI)],m))
 q=p.w
-if(q.length!==0)B.b.J(n,A.b([B.er,B.alt,B.bo,A.w9(q,r,B.afO)],m))
-if(p.e.length!==0)B.b.J(n,A.b([B.cp,A.us(B.pn,r,B.all,new A.aVl(p,a),A.jj(B.y,r,r,r,r,r,r))],m))
+if(q.length!==0)B.b.J(n,A.b([B.er,B.alu,B.bo,A.w9(q,r,B.afO)],m))
+if(p.e.length!==0)B.b.J(n,A.b([B.cp,A.us(B.pn,r,B.alm,new A.aVl(p,a),A.jj(B.y,r,r,r,r,r,r))],m))
 return A.d3(n,b,r,B.vk,B.S,!1)},
 $S:290}
 A.aVl.prototype={
@@ -120536,7 +120536,7 @@ else{r=A.b([new A.a8(B.dC,A.u1(h,h,B.al0,h,new A.aR4(s),s.e==null,h,h,h),h)],n)
 for(m=p.length,l=0;l<p.length;p.length===m||(0,A.A)(p),++l){k=p[l]
 r.push(new A.a8(B.dC,A.u1(h,h,A.S(k,h,h,h,h,h,h,h,h,h),h,new A.aR5(s,k),s.e===k,h,h,h),h))}r=A.b([new A.aK(h,48,A.d3(r,h,h,B.cg,B.as,!1),h),new A.a8(B.SS,A.S(""+o.length+" audioaulas",h,h,h,h,h,h,B.ajR,h,h),h)],n)
 for(m=A.eq(o,0,A.fk(s.f,"count",t.S),A.a_(o).c),j=m.$ti,m=new A.bn(m,m.gH(0),j.i("bn<al.E>")),j=j.i("al.E");m.t();){i=m.d
-r.push(s.awU(i==null?j.a(i):i))}if(o.length>s.f)r.push(new A.a8(B.ef,A.b7x(B.alu,new A.aR6(s)),h))
+r.push(s.awU(i==null?j.a(i):i))}if(o.length>s.f)r.push(new A.a8(B.ef,A.b7x(B.alv,new A.aR6(s)),h))
 B.b.J(q,r)}return A.b0(A.b([A.cG(A.d3(q,h,B.aoR,B.RS,B.S,!1),1),B.a5M],n),B.u,h,B.n,B.o)},
 $S:807}
 A.aR2.prototype={
@@ -120971,7 +120971,7 @@ if(b.a!==B.eO)o.push(B.hY)
 else if(B.d.aJ(r).length===0)o.push(B.al9)
 else o.push(new A.a_0(r,B.aoT))
 n=l.w
-if(n!=null&&n.length!==0)B.b.J(o,A.b([B.b2,A.us(B.pn,B.apP,B.alq,new A.aTY(l,a),m)],s))
+if(n!=null&&n.length!==0)B.b.J(o,A.b([B.b2,A.us(B.pn,B.apP,B.alr,new A.aTY(l,a),m)],s))
 return A.dF(B.aG,A.b([A.d3(A.b([new A.aK(m,this.b*0.32,p,B.aoN),new A.a8(B.SO,A.b0(o,B.U,m,B.n,B.o),m)],s),m,B.aoX,B.fO,B.S,!1),A.hf(m,A.cl(!1,B.D,!0,m,A.ef(m,m,B.iG,m,B.anW,new A.aTZ(a),m,m,"Fechar"),B.k,B.aU,6,m,m,B.cD,m,m,B.a3),m,m,m,14,14,m)],s),B.J,B.aE,m)},
 $S:821}
 A.aTW.prototype={
@@ -121248,7 +121248,7 @@ for(p=d.x,n=p.length,h=0;h<p.length;p.length===n||(0,A.A)(p),++h){f=p[h]
 m=""+f.a
 l=d.DC("audio",m)?"Baixado, toca sem internet":f.b
 q.push(d.a1j(d.DC("audio",m),"audio:"+m,B.y,B.iD,new A.aUw(f),new A.aUx(d,f),l,f.d))}q.push(new A.a8(B.fQ,A.S("Notifica\xe7\xf5es",c,c,c,c,c,c,B.hx,c,c),c))
-q.push(B.a7z)
+q.push(B.a7A)
 q.push(B.b2)
 for(h=0;h<3;++h){e=B.wL[h]
 p=d.r.h(0,e)
@@ -121463,7 +121463,7 @@ if(p!=null){s=A.b([B.b2,A.S(p===o?"Voc\xea acertou.":"Gabarito: "+o+".",e,e,e,e,
 p=q.d
 if(p.length!==0)s.push(new A.a8(B.S5,A.S(p,e,e,e,e,e,e,B.rf,e,e),e))
 s.push(B.d3)
-s.push(A.l6(B.alz,B.apR,new A.aUT(f),A.jj(B.y,e,e,e,e,e,e)))
+s.push(A.l6(B.alA,B.apR,new A.aUT(f),A.jj(B.y,e,e,e,e,e,e)))
 B.b.J(r,s)}return r},
 aqT(){var s,r,q,p,o,n=this,m=null
 if(J.kS(n.y))return n.PP("Ainda n\xe3o h\xe1 flashcards salvos para este artigo no Vacatio.")
@@ -121474,12 +121474,12 @@ s=A.S("Flashcard "+(B.i.aW(n.at,J.bx(n.y))+1)+" de "+J.bx(n.y),m,m,m,m,m,m,B.bb,
 r=A.aP(20)
 p=A.cX(B.y,1)
 o=t.p
-return A.b([s,B.b2,A.d8(!1,m,!0,A.aW(m,A.dW(A.S(n.ay?q.b:q.a,m,m,m,m,m,m,B.ah4,B.aM,m),m,m),B.k,m,B.LF,new A.aE(B.Q,m,p,r,m,m,B.z),m,m,m,m,B.ot,m,m,m),m,!0,m,m,m,m,B.apZ,m,m,m,m,m,new A.aUJ(n),m,m,m,m,m,m,m),B.b2,B.alO,B.b2,A.bt(A.b([A.cG(A.b7x(B.akJ,new A.aUK(n)),1),B.dk,A.cG(A.l6(B.alP,m,new A.aUL(n),A.jj(B.y,m,m,m,m,m,m)),1)],o),B.u,m,B.n,B.o,0)],o)},
+return A.b([s,B.b2,A.d8(!1,m,!0,A.aW(m,A.dW(A.S(n.ay?q.b:q.a,m,m,m,m,m,m,B.ah4,B.aM,m),m,m),B.k,m,B.LF,new A.aE(B.Q,m,p,r,m,m,B.z),m,m,m,m,B.ot,m,m,m),m,!0,m,m,m,m,B.apZ,m,m,m,m,m,new A.aUJ(n),m,m,m,m,m,m,m),B.b2,B.alP,B.b2,A.bt(A.b([A.cG(A.b7x(B.akJ,new A.aUK(n)),1),B.dk,A.cG(A.l6(B.alQ,m,new A.aUL(n),A.jj(B.y,m,m,m,m,m,m)),1)],o),B.u,m,B.n,B.o,0)],o)},
 aAL(){var s=null,r=this.z
 if(r==null)return this.PP("Ainda n\xe3o h\xe1 resumo salvo para este artigo no Vacatio.")
 return A.b([A.S(r.a,s,s,s,s,s,s,B.Iq,s,s),B.b2,A.w9(r.b,s,B.aiO)],t.p)},
 aAO(){var s=null,r=t.p
-return A.b([A.fm(new A.a8(B.c7,A.b0(A.b([B.al3,B.c_,A.S("Acertos nesta sess\xe3o: "+this.ch+" de "+this.CW+". O n\xedvel deste artigo fica salvo neste aparelho e sobe quando voc\xea acerta, desce quando erra.",s,s,s,s,s,s,B.rf,s,s),B.d3,A.l6(B.alR,s,new A.aUV(this),A.jj(B.y,s,s,s,s,s,s))],r),B.U,s,B.n,B.o),s),B.Q,s,s)],r)}}
+return A.b([A.fm(new A.a8(B.c7,A.b0(A.b([B.al3,B.c_,A.S("Acertos nesta sess\xe3o: "+this.ch+" de "+this.CW+". O n\xedvel deste artigo fica salvo neste aparelho e sobe quando voc\xea acerta, desce quando erra.",s,s,s,s,s,s,B.rf,s,s),B.d3,A.l6(B.alS,s,new A.aUV(this),A.jj(B.y,s,s,s,s,s,s))],r),B.U,s,B.n,B.o),s),B.Q,s,s)],r)}}
 A.aUE.prototype={
 $0(){var s=this.a
 s.f=this.b
@@ -121632,7 +121632,7 @@ m=A.ko(0,new A.Mt(n?B.y:o,i))
 r=A.b([r,p,m,A.hf(0,new A.Nq(n?B.y:o,i),i,i,0,0,i,i)],h)
 if(q){p=A.cX(B.f,2)
 o=A.cX(B.f.O(0.9),2)
-r.push(A.hf(i,A.b0(A.b([A.aW(i,A.aW(i,A.p5(A.o9("assets/images/logo-vacatio-434.webp",B.H,i,i,B.bX,B.dt,!1,i,i,i),1.08,i,i),B.aJ,i,i,new A.aE(B.y,i,o,i,B.a1U,i,B.bK),i,70,i,i,i,i,i,70),B.k,i,i,new A.aE(i,i,p,i,B.a_G,i,B.bK),i,i,i,i,B.T_,i,i,i),B.cq,B.al5,B.cq,B.alf,B.c_,A.bt(A.b([A.aW(i,i,B.k,i,i,new A.aE(B.f.O(0.4),i,i,A.aP(999),i,i,B.z),i,28,i,i,i,i,i,2),B.dO,B.TM],h),B.u,i,B.b8,B.o,0)],h),B.u,i,B.n,B.o),i,i,8,i,f+28,160))}else r.push(new A.a8(new A.U(20,f+20,20,44),A.b0(A.b([A.S(j.c,i,2,B.R,i,i,i,B.afE,i,i),B.cq,A.S(j.d,i,1,B.R,i,i,i,B.ahp,i,i)],h),B.U,i,B.pP,B.o),i))
+r.push(A.hf(i,A.b0(A.b([A.aW(i,A.aW(i,A.p5(A.o9("assets/images/logo-vacatio-434.webp",B.H,i,i,B.bX,B.dt,!1,i,i,i),1.08,i,i),B.aJ,i,i,new A.aE(B.y,i,o,i,B.a1U,i,B.bK),i,70,i,i,i,i,i,70),B.k,i,i,new A.aE(i,i,p,i,B.a_G,i,B.bK),i,i,i,i,B.T_,i,i,i),B.cq,B.al5,B.cq,B.alg,B.c_,A.bt(A.b([A.aW(i,i,B.k,i,i,new A.aE(B.f.O(0.4),i,i,A.aP(999),i,i,B.z),i,28,i,i,i,i,i,2),B.dO,B.TM],h),B.u,i,B.b8,B.o,0)],h),B.u,i,B.n,B.o),i,i,8,i,f+28,160))}else r.push(new A.a8(new A.U(20,f+20,20,44),A.b0(A.b([A.S(j.c,i,2,B.R,i,i,i,B.afE,i,i),B.cq,A.S(j.d,i,1,B.R,i,i,i,B.ahp,i,i)],h),B.U,i,B.pP,B.o),i))
 if(q){q=j.ax
 if(q==null)q=new A.arV()
 p=j.ch
@@ -121957,7 +121957,7 @@ q=s}return q},
 l(){this.ga_n().l()
 this.ak6()},
 K(a){var s,r,q,p,o,n,m,l=null,k=this.a.e,j=t.p
-k=A.bt(A.b([B.Tv,new A.KH(!0,k,l,l,l,l,B.k,l,!1,l,l,!0,l,new A.a7T(B.alc,B.Vf,l,l,l),B.apF),B.dO],j),B.u,l,B.n,B.o,0)
+k=A.bt(A.b([B.Tv,new A.KH(!0,k,l,l,l,l,B.k,l,!1,l,l,!0,l,new A.a7T(B.ald,B.Vf,l,l,l),B.apF),B.dO],j),B.u,l,B.n,B.o,0)
 s=A.b75(new A.aHd(this),11,B.apu,B.cg,B.as,new A.aHe())
 r=A.aP(16)
 q=A.cX(B.f.O(0.1),1)
@@ -121966,7 +121966,7 @@ o=A.b([],j)
 for(n=0;n<16;++n){m=A.b([],j)
 if(n>0)m.push(new A.qa(1,B.f.O(0.1),l))
 m.push(new A.es(new A.aHf(this,n),l))
-B.b.J(o,m)}return A.b0(A.b([k,B.a7r,new A.aK(l,150,s,l),B.as_,A.aW(l,A.cl(!1,B.D,!0,p,A.b0(o,B.u,l,B.n,B.o),B.aJ,B.k5,0,l,l,l,l,l,B.a3),B.k,l,l,new A.aE(l,l,q,r,l,l,B.z),l,l,l,B.cg,l,l,l,l)],j),B.U,l,B.n,B.o)}}
+B.b.J(o,m)}return A.b0(A.b([k,B.a7s,new A.aK(l,150,s,l),B.as_,A.aW(l,A.cl(!1,B.D,!0,p,A.b0(o,B.u,l,B.n,B.o),B.aJ,B.k5,0,l,l,l,l,l,B.a3),B.k,l,l,new A.aE(l,l,q,r,l,l,B.z),l,l,l,B.cg,l,l,l,l)],j),B.U,l,B.n,B.o)}}
 A.aHe.prototype={
 $2(a,b){return B.mi},
 $S:128}
@@ -122623,7 +122623,7 @@ if((c?j:h.f)!=null&&h.f.length!==0){d=B.y.O(0.1)
 q=A.aP(999)
 B.b.J(s,A.b([B.c_,A.aW(j,A.S(h.f.toUpperCase(),j,j,j,j,j,j,B.aiC,j,j),B.k,j,j,new A.aE(d,j,j,q,j,j,B.z),j,j,j,j,B.S7,j,j,j)],n))}s.push(B.co)
 d=A.b([],n)
-if((c?j:h.gUT())!=null)d.push(A.us(B.V1,B.anY,B.ali,new A.aTS(k,h),A.jj(B.y,j,B.f,B.adU,j,new A.cc(A.aP(14),B.t),j)))
+if((c?j:h.gUT())!=null)d.push(A.us(B.V1,B.anY,B.alj,new A.aTS(k,h),A.jj(B.y,j,B.f,B.adU,j,new A.cc(A.aP(14),B.t),j)))
 else d.push(B.Tr)
 if((c?j:h.gUS())!=null&&h.gUS()!=h.gUT()){c=B.f.O(0.18)
 B.b.J(d,A.b([B.c_,A.HQ(B.Vx,B.anP,B.amb,new A.aTT(k,h),A.b1e(j,j,B.f.O(0.06),j,j,j,j,j,j,B.f,j,B.HG,j,j,new A.cc(A.aP(14),B.t),new A.aL(c,1,B.B,-1),j,j,j,j))],n))}s.push(new A.dw(B.Lx,A.b0(d,B.bk,j,B.n,B.o),j))
@@ -126755,9 +126755,9 @@ B.ef=new A.U(16,16,16,16)
 B.f=new A.w(1,1,1,1,B.h)
 B.ain=new A.r(!0,B.f,null,null,null,null,14,null,null,null,null,null,1.4,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.amj=new A.az("A sess\xe3o ao vivo usa a cota de IA do Vacatio. Ela fica desligada at\xe9 Mason autorizar o gasto nomeando o Professor. Nenhuma cota foi gasta nesta etapa.",null,B.ain,null,null,null,null,null,null,null,null)
-B.a7x=new A.a8(B.ef,B.amj,null)
+B.a7y=new A.a8(B.ef,B.amj,null)
 B.asG=new A.aFh(0,"elevated")
-B.NL=new A.pW(B.Q,null,null,B.a7x,null)
+B.NL=new A.pW(B.Q,null,null,B.a7y,null)
 B.NN=new A.Et(null,null,null,null,null,null)
 B.asF=new A.aDh(0,"material")
 B.O_=new A.pX(null,null,null,null,null,null,null,null)
@@ -126769,8 +126769,8 @@ B.NZ=new A.pX(null,null,null,B.y,null,null,null,null)
 B.ne=new A.hZ(B.H,null,null,B.NZ,null)
 B.a5=new A.w(1,0.7215686274509804,0.7372549019607844,0.7686274509803922,B.h)
 B.jB=new A.r(!0,B.a5,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alM=new A.az("Print real da vers\xe3o de computador",null,B.jB,null,null,null,null,null,null,null,null)
-B.NP=new A.hZ(B.H,null,null,B.alM,null)
+B.alN=new A.az("Print real da vers\xe3o de computador",null,B.jB,null,null,null,null,null,null,null,null)
+B.NP=new A.hZ(B.H,null,null,B.alN,null)
 B.Vn=new A.c_(B.eX,30,B.cE,null,null)
 B.NR=new A.hZ(B.H,null,null,B.Vn,null)
 B.NS=new A.Ex(null,null,null,null,null,null,null,null,null,null)
@@ -127446,20 +127446,20 @@ B.dE=new A.U2(1,"loose")
 B.Ou=new A.w(0.8,1,1,1,B.h)
 B.dF=new A.Uc(1,"italic")
 B.ak5=new A.r(!0,B.Ou,null,"PlayfairDisplay",null,null,11,null,B.dF,null,null,null,1.2,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alg=new A.az("A for\xe7a da lei\nna palma da sua m\xe3o.",null,B.ak5,null,null,null,null,null,null,null,null)
-B.TK=new A.uu(B.ce,B.H,B.alg,null)
+B.alh=new A.az("A for\xe7a da lei\nna palma da sua m\xe3o.",null,B.ak5,null,null,null,null,null,null,null,null)
+B.TK=new A.uu(B.ce,B.H,B.alh,null)
 B.TM=new A.jk(1,B.dE,B.TK,null)
 B.b8=new A.qJ(2,"center")
 B.o=new A.VR(1,"max")
 B.dY=new A.aCB(1,"down")
 B.ah6=new A.r(!0,B.f,null,null,null,null,15,null,B.dF,null,null,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alx=new A.az("Vade Mecum",null,B.ah6,null,null,null,!1,null,1,null,null)
+B.aly=new A.az("Vade Mecum",null,B.ah6,null,null,null,!1,null,1,null,null)
 B.cq=new A.aK(null,4,null,null)
 B.P4=new A.w(0.9019607843137255,0.9019607843137255,0.09803921568627451,0.25882352941176473,B.h)
 B.c8=new A.iC(600)
 B.ako=new A.r(!0,B.P4,null,null,null,null,9.5,B.c8,null,2.1,null,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.akN=new A.az("USO PROFISSIONAL",null,B.ako,null,null,null,null,null,null,null,null)
-B.a_t=s([B.alx,B.cq,B.akN],t.p)
+B.a_t=s([B.aly,B.cq,B.akN],t.p)
 B.Qc=new A.q3(B.S,B.b8,B.o,B.U,null,B.dY,null,0,B.a_t,null)
 B.TJ=new A.uu(B.ce,B.bQ,B.Qc,null)
 B.TN=new A.jk(1,B.dE,B.TJ,null)
@@ -127468,8 +127468,8 @@ B.ch=new A.iC(800)
 B.aio=new A.r(!0,B.f,null,null,null,null,20,B.ch,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.al_=new A.az("Chat Jur\xeddico",null,B.aio,null,null,null,null,null,null,null,null)
 B.hz=new A.r(!0,B.a5,null,null,null,null,13,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alE=new A.az("Com fonte da lei",null,B.hz,null,null,null,null,null,null,null,null)
-B.a_N=s([B.al_,B.alE],t.p)
+B.alF=new A.az("Com fonte da lei",null,B.hz,null,null,null,null,null,null,null,null)
+B.a_N=s([B.al_,B.alF],t.p)
 B.Qd=new A.q3(B.S,B.n,B.o,B.U,null,B.dY,null,0,B.a_N,null)
 B.TO=new A.jk(1,B.dE,B.Qd,null)
 B.TP=new A.yX(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -129737,55 +129737,55 @@ B.CC=new A.Wq(0,"nearestOverlay")
 B.a7j=new A.Wq(1,"rootOverlay")
 B.Sb=new A.U(12,0,12,8)
 B.rh=new A.r(!0,B.f,null,null,null,null,15,B.ah,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alN=new A.az("Leis mais procuradas",null,B.rh,null,null,null,null,null,null,null,null)
-B.a7k=new A.a8(B.Sb,B.alN,null)
-B.alS=new A.az("Nenhuma lei recente ainda.",null,B.hz,null,null,null,null,null,null,null,null)
-B.a7l=new A.a8(B.iu,B.alS,null)
+B.alO=new A.az("Leis mais procuradas",null,B.rh,null,null,null,null,null,null,null,null)
+B.a7k=new A.a8(B.Sb,B.alO,null)
+B.alT=new A.az("Nenhuma lei recente ainda.",null,B.hz,null,null,null,null,null,null,null,null)
+B.a7l=new A.a8(B.iu,B.alT,null)
 B.hA=new A.r(!0,B.a5,null,null,null,null,null,B.q,null,null,null,null,1.4,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.akY=new A.az("Links de vacatio.com.br est\xe3o preparados para abrir a tela certa no aplicativo. A liga\xe7\xe3o oficial do dom\xednio entra s\xf3 com pacote e assinatura oficiais conferidos, sem trocar DNS nem Worker.",null,B.hA,null,null,null,null,null,null,null,null)
 B.a7m=new A.a8(B.or,B.akY,null)
 B.a7n=new A.a8(B.eR,B.v3,null)
 B.agA=new A.r(!0,B.f,null,null,null,null,17,B.ah,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alD=new A.az("Tudo do Direito em segundos",null,B.agA,null,null,null,null,null,null,null,null)
-B.JQ=new A.dv(B.bQ,null,null,B.alD,null)
+B.alE=new A.az("Tudo do Direito em segundos",null,B.agA,null,null,null,null,null,null,null,null)
+B.JQ=new A.dv(B.bQ,null,null,B.alE,null)
 B.a7o=new A.a8(B.vj,B.JQ,null)
 B.Sf=new A.U(12,20,12,8)
 B.am5=new A.az("Recentes",null,B.rh,null,null,null,null,null,null,null,null)
 B.a7p=new A.a8(B.Sf,B.am5,null)
 B.ajF=new A.r(!0,B.f,null,"Barlow",null,null,11,B.c8,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ald=new A.az("Ver todos",null,B.ajF,null,null,null,null,null,null,null,null)
-B.a7q=new A.a8(B.vf,B.ald,null)
+B.ale=new A.az("Ver todos",null,B.ajF,null,null,null,null,null,null,null,null)
+B.a7q=new A.a8(B.vf,B.ale,null)
+B.Sr=new A.U(16,12,16,20)
+B.Pf=new A.w(0.5411764705882353,1,1,1,B.h)
+B.ag0=new A.r(!0,B.Pf,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.alc=new A.az("Vacatio Flutter \u2022 Vers\xe3o 5.0.4",null,B.ag0,null,null,null,null,null,null,null,null)
+B.a7r=new A.a8(B.Sr,B.alc,null)
 B.SI=new A.U(20,0,16,12)
 B.afP=new A.r(!0,B.a5,null,"Barlow",null,null,14,B.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alF=new A.az("Fun\xe7\xf5es para potencializar seus estudos",null,B.afP,null,null,null,null,null,null,null,null)
-B.a7r=new A.a8(B.SI,B.alF,null)
+B.alG=new A.az("Fun\xe7\xf5es para potencializar seus estudos",null,B.afP,null,null,null,null,null,null,null,null)
+B.a7s=new A.a8(B.SI,B.alG,null)
 B.akK=new A.az("Texto desta lei ainda nao esta no aplicativo.",null,B.bB,null,B.aM,null,null,null,null,null,null)
-B.a7s=new A.a8(B.ot,B.akK,null)
+B.a7t=new A.a8(B.ot,B.akK,null)
 B.tZ=new A.pX(2,null,null,null,null,null,null,null)
 B.ae6=new A.aK(18,18,B.tZ,null)
 B.d2=new A.aK(10,null,null,null)
 B.alW=new A.az("Procurando nas 138 leis...",null,B.bB,null,null,null,null,null,null,null,null)
 B.ZC=s([B.ae6,B.d2,B.alW],t.p)
 B.aaS=new A.rf(B.as,B.n,B.o,B.u,null,B.dY,null,0,B.ZC,null)
-B.a7t=new A.a8(B.kL,B.aaS,null)
+B.a7u=new A.a8(B.kL,B.aaS,null)
 B.T0=new A.U(40,40,40,40)
 B.CD=new A.a8(B.T0,B.ne,null)
 B.SZ=new A.U(32,32,32,32)
 B.lG=new A.a8(B.SZ,B.hY,null)
-B.als=new A.az("Esta lei n\xe3o traz cap\xedtulos separados no texto.",null,B.hA,null,null,null,null,null,null,null,null)
-B.a7u=new A.a8(B.c7,B.als,null)
-B.a7v=new A.a8(B.vc,B.hY,null)
+B.alt=new A.az("Esta lei n\xe3o traz cap\xedtulos separados no texto.",null,B.hA,null,null,null,null,null,null,null,null)
+B.a7v=new A.a8(B.c7,B.alt,null)
+B.a7w=new A.a8(B.vc,B.hY,null)
 B.al6=new A.az("A resposta de IA que explica com as pr\xf3prias palavras gasta cota e fica desligada at\xe9 Mason autorizar. Aqui a resposta \xe9 o texto real da lei, com a fonte citada.",null,B.jB,null,null,null,null,null,null,null,null)
-B.a7y=new A.a8(B.kL,B.al6,null)
-B.NM=new A.pW(B.Q,null,null,B.a7y,null)
-B.a7w=new A.a8(B.cg,B.NM,null)
+B.a7z=new A.a8(B.kL,B.al6,null)
+B.NM=new A.pW(B.Q,null,null,B.a7z,null)
+B.a7x=new A.a8(B.cg,B.NM,null)
 B.am1=new A.az("Tr\xeas tipos separados, sem duplicar o mesmo conte\xfado. A chegada s\xf3 \xe9 declarada com prova no aparelho.",null,B.hA,null,null,null,null,null,null,null,null)
-B.a7z=new A.a8(B.or,B.am1,null)
-B.Sr=new A.U(16,12,16,20)
-B.Pf=new A.w(0.5411764705882353,1,1,1,B.h)
-B.ag0=new A.r(!0,B.Pf,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alV=new A.az("Vacatio Flutter \u2022 Vers\xe3o 5.0.3",null,B.ag0,null,null,null,null,null,null,null,null)
-B.a7A=new A.a8(B.Sr,B.alV,null)
+B.a7A=new A.a8(B.or,B.am1,null)
 B.a7B=new A.HV(null)
 B.bG=new A.WA(0,"fill")
 B.aV=new A.WA(1,"stroke")
@@ -129921,8 +129921,8 @@ B.Gt=new A.Ao(2,"bubble")
 B.qm=new A.lq(null,null)
 B.Vy=new A.c_(B.iF,null,B.i5,null,null)
 B.In=new A.r(!0,B.ad,null,null,null,null,18,B.ah,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alG=new A.az("Premium ativo",null,B.In,null,null,null,null,null,null,null,null)
-B.a2q=s([B.Vy,B.d2,B.alG],t.p)
+B.alH=new A.az("Premium ativo",null,B.In,null,null,null,null,null,null,null,null)
+B.a2q=s([B.Vy,B.d2,B.alH],t.p)
 B.aaR=new A.rf(B.as,B.n,B.o,B.u,null,B.dY,null,0,B.a2q,null)
 B.abf=new A.Ji(1333)
 B.qn=new A.Ji(2222)
@@ -130266,8 +130266,8 @@ B.amm=new A.az("Nao deu para abrir este livro agora.",null,null,null,null,null,n
 B.aej=new A.iS(B.amm,null,null,null,null,null,null,null,null,null,null,null,null,B.cX,!1,null,null,null,B.J,null)
 B.amd=new A.az("Esta lei ainda n\xe3o est\xe1 no cat\xe1logo do aplicativo.",null,null,null,null,null,null,null,null,null,null)
 B.aek=new A.iS(B.amd,null,null,null,null,null,null,null,null,null,null,null,null,B.cX,!1,null,null,null,B.J,null)
-B.alQ=new A.az("Link copiado.",null,null,null,null,null,null,null,null,null,null)
-B.ael=new A.iS(B.alQ,null,null,null,null,null,null,null,null,null,null,null,null,B.cX,!1,null,null,null,B.J,null)
+B.alR=new A.az("Link copiado.",null,null,null,null,null,null,null,null,null,null)
+B.ael=new A.iS(B.alR,null,null,null,null,null,null,null,null,null,null,null,null,B.cX,!1,null,null,null,B.J,null)
 B.r5=new A.K2(0,"permissive")
 B.aem=new A.K2(1,"normal")
 B.aen=new A.K2(2,"forced")
@@ -130783,50 +130783,50 @@ B.al7=new A.az("Abrir fonte oficial",null,null,null,null,null,null,null,null,nul
 B.al8=new A.az("Esqueci minha senha",null,null,null,null,null,null,null,null,null,null)
 B.al9=new A.az("Texto completo desta noticia ainda nao esta no aplicativo.",null,B.bb,null,null,null,null,null,null,null,null)
 B.alb=new A.az("Restaurar compras",null,null,null,null,null,null,null,null,null,null)
-B.alc=new A.az("Do Vade",null,null,null,null,null,null,null,null,null,null)
+B.ald=new A.az("Do Vade",null,null,null,null,null,null,null,null,null,null)
 B.rk=new A.az("Tentar de novo",null,null,null,null,null,null,null,null,null,null)
-B.ale=new A.az("Ja tenho conta, entrar",null,null,null,null,null,null,null,null,null,null)
+B.alf=new A.az("Ja tenho conta, entrar",null,null,null,null,null,null,null,null,null,null)
 B.OW=new A.w(0.9490196078431372,1,1,1,B.h)
 B.aiS=new A.r(!0,B.OW,null,"Barlow",null,null,9,B.ah,null,2.25,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alf=new A.az("USO PROFISSIONAL",null,B.aiS,null,null,null,null,null,1,null,null)
-B.alh=new A.az("Cap\xedtulos",null,B.Ir,null,null,null,null,null,null,null,null)
+B.alg=new A.az("USO PROFISSIONAL",null,B.aiS,null,null,null,null,null,1,null,null)
+B.ali=new A.az("Cap\xedtulos",null,B.Ir,null,null,null,null,null,null,null,null)
 B.agx=new A.r(!0,B.f,null,null,null,null,16,B.ah,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ali=new A.az("Ler agora",null,B.agx,null,null,null,null,null,null,null,null)
-B.alj=new A.az("Adicionar grifo",null,null,null,null,null,null,null,null,null,null)
-B.alk=new A.az("Refer\xeancia",null,B.cy,null,null,null,null,null,null,null,null)
-B.all=new A.az("Abrir publica\xe7\xe3o oficial",null,null,null,null,null,null,null,null,null,null)
-B.alm=new A.az("Sair da conta",null,null,null,null,null,null,null,null,null,null)
+B.alj=new A.az("Ler agora",null,B.agx,null,null,null,null,null,null,null,null)
+B.alk=new A.az("Adicionar grifo",null,null,null,null,null,null,null,null,null,null)
+B.all=new A.az("Refer\xeancia",null,B.cy,null,null,null,null,null,null,null,null)
+B.alm=new A.az("Abrir publica\xe7\xe3o oficial",null,null,null,null,null,null,null,null,null,null)
+B.aln=new A.az("Sair da conta",null,null,null,null,null,null,null,null,null,null)
 B.aiT=new A.r(!0,B.a5,null,null,null,null,15,B.q,null,null,null,null,1.4,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aln=new A.az("No computador, o menu fica aberto do lado esquerdo e o painel vai de uma ponta a outra. \xc9 a mesma conta e o mesmo Premium.",null,B.aiT,null,null,null,null,null,null,null,null)
+B.alo=new A.az("No computador, o menu fica aberto do lado esquerdo e o painel vai de uma ponta a outra. \xc9 a mesma conta e o mesmo Premium.",null,B.aiT,null,null,null,null,null,null,null,null)
 B.afo=new A.r(!0,B.f,null,null,null,null,22,B.ch,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alo=new A.az("Notifica\xe7\xf5es que voc\xea recebe",null,B.afo,null,null,null,null,null,null,null,null)
+B.alp=new A.az("Notifica\xe7\xf5es que voc\xea recebe",null,B.afo,null,null,null,null,null,null,null,null)
 B.afJ=new A.r(!0,null,null,null,null,null,13,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alp=new A.az("Professor",null,B.afJ,null,null,null,null,null,null,null,null)
-B.alq=new A.az("Ler na fonte original",null,null,null,null,null,null,null,null,null,null)
+B.alq=new A.az("Professor",null,B.afJ,null,null,null,null,null,null,null,null)
+B.alr=new A.az("Ler na fonte original",null,null,null,null,null,null,null,null,null,null)
 B.rg=new A.r(!0,B.f,null,null,null,null,24,B.ch,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alr=new A.az("Seu estudo guardado",null,B.rg,null,null,null,null,null,null,null,null)
-B.alt=new A.az("Texto completo",null,B.cy,null,null,null,null,null,null,null,null)
-B.alu=new A.az("Mostrar mais audioaulas",null,null,null,null,null,null,null,null,null,null)
+B.als=new A.az("Seu estudo guardado",null,B.rg,null,null,null,null,null,null,null,null)
+B.alu=new A.az("Texto completo",null,B.cy,null,null,null,null,null,null,null,null)
+B.alv=new A.az("Mostrar mais audioaulas",null,null,null,null,null,null,null,null,null,null)
 B.agS=new A.r(!0,B.f,null,null,null,null,12,B.ah,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alv=new A.az("-62%",null,B.agS,null,null,null,null,null,null,null,null)
-B.alw=new A.az("Cancelar sem pegadinha",null,B.Il,null,null,null,null,null,null,null,null)
+B.alw=new A.az("-62%",null,B.agS,null,null,null,null,null,null,null,null)
+B.alx=new A.az("Cancelar sem pegadinha",null,B.Il,null,null,null,null,null,null,null,null)
 B.Io=new A.r(!0,B.a5,null,null,null,null,null,null,null,null,null,null,1.4,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aly=new A.az("Tr\xeas tipos separados, sem duplicar. A chegada s\xf3 \xe9 declarada com prova no aparelho.",null,B.Io,null,null,null,null,null,null,null,null)
-B.alz=new A.az("Pr\xf3xima quest\xe3o",null,null,null,null,null,null,null,null,null,null)
+B.alz=new A.az("Tr\xeas tipos separados, sem duplicar. A chegada s\xf3 \xe9 declarada com prova no aparelho.",null,B.Io,null,null,null,null,null,null,null,null)
+B.alA=new A.az("Pr\xf3xima quest\xe3o",null,null,null,null,null,null,null,null,null,null)
 B.afx=new A.r(!0,B.f,null,null,null,null,14,B.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alA=new A.az("Qual artigo voc\xea procura?",null,B.afx,null,B.aM,null,null,null,null,null,null)
-B.alB=new A.az("Professor por voz",null,B.rg,null,B.aM,null,null,null,null,null,null)
-B.alC=new A.az("Ferramentas do Vade",null,null,null,null,null,null,null,null,null,null)
-B.alH=new A.az("Assinatura",null,null,null,null,null,null,null,null,null,null)
-B.alI=new A.az("Criar conta",null,null,null,null,null,null,null,null,null,null)
-B.alJ=new A.az("Cancele quando quiser",null,B.hz,null,B.aM,null,null,null,null,null,null)
-B.alK=new A.az("Ver no Planalto",null,null,null,null,null,null,null,null,null,null)
-B.alL=new A.az("Salvar anota\xe7\xe3o",null,null,null,null,null,null,null,null,null,null)
-B.alO=new A.az("Toque no card para virar.",null,B.dm,null,null,null,null,null,null,null,null)
-B.alP=new A.az("Acertei",null,null,null,null,null,null,null,null,null,null)
-B.alR=new A.az("Revisar agora",null,null,null,null,null,null,null,null,null,null)
-B.alT=new A.az("Nenhum artigo favorito nesta lei. Toque no cora\xe7\xe3o dentro do artigo.",null,B.bb,null,null,null,null,null,null,null,null)
-B.alU=new A.az("\xc1rea vis\xedvel s\xf3 para a conta admin. Envio de push segue a trava do sistema, sem duplicar e sem declarar chegada sem prova.",null,B.Io,null,null,null,null,null,null,null,null)
+B.alB=new A.az("Qual artigo voc\xea procura?",null,B.afx,null,B.aM,null,null,null,null,null,null)
+B.alC=new A.az("Professor por voz",null,B.rg,null,B.aM,null,null,null,null,null,null)
+B.alD=new A.az("Ferramentas do Vade",null,null,null,null,null,null,null,null,null,null)
+B.alI=new A.az("Assinatura",null,null,null,null,null,null,null,null,null,null)
+B.alJ=new A.az("Criar conta",null,null,null,null,null,null,null,null,null,null)
+B.alK=new A.az("Cancele quando quiser",null,B.hz,null,B.aM,null,null,null,null,null,null)
+B.alL=new A.az("Ver no Planalto",null,null,null,null,null,null,null,null,null,null)
+B.alM=new A.az("Salvar anota\xe7\xe3o",null,null,null,null,null,null,null,null,null,null)
+B.alP=new A.az("Toque no card para virar.",null,B.dm,null,null,null,null,null,null,null,null)
+B.alQ=new A.az("Acertei",null,null,null,null,null,null,null,null,null,null)
+B.alS=new A.az("Revisar agora",null,null,null,null,null,null,null,null,null,null)
+B.alU=new A.az("Nenhum artigo favorito nesta lei. Toque no cora\xe7\xe3o dentro do artigo.",null,B.bb,null,null,null,null,null,null,null,null)
+B.alV=new A.az("\xc1rea vis\xedvel s\xf3 para a conta admin. Envio de push segue a trava do sistema, sem duplicar e sem declarar chegada sem prova.",null,B.Io,null,null,null,null,null,null,null,null)
 B.alX=new A.az("Sobre o livro",null,B.In,null,null,null,null,null,null,null,null)
 B.alY=new A.az("Copiar link do site",null,null,null,null,null,null,null,null,null,null)
 B.ajX=new A.r(!0,B.f,null,null,null,null,11,null,null,null,null,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null)
